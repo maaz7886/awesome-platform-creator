@@ -3,7 +3,7 @@ import { Eyebrow, Reveal, Section, MAIL } from "./primitives";
 const LINKS = [
   { label: MAIL, href: `mailto:${MAIL}`, icon: "✉" },
   { label: "+91 73858 54649", href: "tel:+917385854649", icon: "✆" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/maazpatel", icon: "in" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/maaz-patel", icon: "in" },
   { label: "maazpatel.com", href: "https://maazpatel.com", icon: "↗" },
 ];
 

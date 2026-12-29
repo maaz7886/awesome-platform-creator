@@ -9,7 +9,7 @@ export const IDENTITY = {
   descriptor: "AI Platform Architect · AI-Native Transformation Strategist · Speaker",
   base: "Bengaluru, India",
   email: "maazaivalytics@gmail.com",
-  linkedin: "https://www.linkedin.com/in/maazpatel",
+  linkedin: "https://www.linkedin.com/in/maaz-patel",
   company: "https://aivalytics.com",
   site: "https://awesome-platform-creator.lovable.app",
   statement: "Building AI-ready people, institutions and organizations for the AI-native economy.",
